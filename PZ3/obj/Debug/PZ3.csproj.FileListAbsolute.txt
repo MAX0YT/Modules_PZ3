@@ -14,3 +14,8 @@ D:\ЗРЯ Я ТУДА ПОЛЕЗ\модули\PZ3\PZ3\obj\Debug\PZ3.csproj.Gener
 D:\ЗРЯ Я ТУДА ПОЛЕЗ\модули\PZ3\PZ3\obj\Debug\PZ3.csproj.CoreCompileInputs.cache
 D:\ЗРЯ Я ТУДА ПОЛЕЗ\модули\PZ3\PZ3\obj\Debug\PZ3.exe
 D:\ЗРЯ Я ТУДА ПОЛЕЗ\модули\PZ3\PZ3\obj\Debug\PZ3.pdb
+D:\ЗРЯ Я ТУДА ПОЛЕЗ\модули\PZ3\PZ3\obj\Debug\PZ3.exe.config
+D:\ЗРЯ Я ТУДА ПОЛЕЗ\модули\PZ3\PZ3\obj\Debug\Pages\Autho.g.cs
+D:\ЗРЯ Я ТУДА ПОЛЕЗ\модули\PZ3\PZ3\obj\Debug\Pages\Client.g.cs
+D:\ЗРЯ Я ТУДА ПОЛЕЗ\модули\PZ3\PZ3\obj\Debug\Pages\Autho.baml
+D:\ЗРЯ Я ТУДА ПОЛЕЗ\модули\PZ3\PZ3\obj\Debug\Pages\Client.baml
